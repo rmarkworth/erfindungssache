@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 5,
+  "titel": "Der Adventskalender",
+  "jahr": "um 1903",
+  "ort": "München",
+  "stil": "collage",
+  "teaser": "Am 1. Dezember geht das erste Türchen auf. Die Idee soll auf eine Pfarrersfrau aus Schwaben zurückgehen, die ihrem Sohn Gebäck auf einen Karton nähte. Türchen kamen erst 1920 dazu.",
+  "bild": "img/akte-05.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-11-29"
+ },
+ {
   "akte": 4,
   "titel": "Die Brille",
   "jahr": "um 1290",
