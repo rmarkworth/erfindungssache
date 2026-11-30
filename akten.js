@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 6,
+  "titel": "Der Reißverschluss",
+  "jahr": "1893",
+  "ort": "Chicago",
+  "stil": "iso",
+  "teaser": "Zuerst war er ein Flop: Die Haken klemmten und sprangen auf, und sein erster Erfinder erlebte den Erfolg nie. Erst kleine Zähne mit Höcker und Mulde machten ihn zum Welterfolg.",
+  "bild": "img/akte-06.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-01"
+ },
+ {
   "akte": 5,
   "titel": "Der Adventskalender",
   "jahr": "um 1903",
