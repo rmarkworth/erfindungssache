@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 7,
+  "titel": "Der Buchdruck",
+  "jahr": "um 1450",
+  "ort": "Mainz",
+  "stil": "collage",
+  "teaser": "Für eine Bibel brauchte ein Schreiber etwa ein Jahr. Eine Werkstatt in Mainz druckte rund 180 in etwa zwei Jahren. Doch Gutenbergs Name steht in keiner davon.",
+  "bild": "img/akte-07.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-03"
+ },
+ {
   "akte": 6,
   "titel": "Der Reißverschluss",
   "jahr": "1893",
