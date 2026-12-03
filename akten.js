@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 8,
+  "titel": "Die Ampel",
+  "jahr": "1868",
+  "ort": "London",
+  "stil": "iso",
+  "teaser": "Die erste Ampel der Welt stand vor dem Londoner Parlament und lief mit Gas. Nach wenigen Wochen ist sie explodiert. Erst 1914 kam die Ampel mit Strom.",
+  "bild": "img/akte-08.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-06"
+ },
+ {
   "akte": 7,
   "titel": "Der Buchdruck",
   "jahr": "um 1450",
