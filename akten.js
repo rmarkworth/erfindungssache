@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 10,
+  "titel": "Der Kühlschrank",
+  "jahr": "1877",
+  "ort": "Triest",
+  "stil": "iso",
+  "teaser": "Früher kam Eis per Schiff aus Norwegen nach London. Den Durchbruch schaffte Carl Linde mit seiner Kältemaschine in einer Brauerei, den Kühlschrank für zu Hause bauten später andere.",
+  "bild": "img/akte-10.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-08"
+ },
+ {
   "akte": 8,
   "titel": "Die Ampel",
   "jahr": "1868",
