@@ -79,7 +79,18 @@ function nav() {
     nav.classList.toggle('is-open', open);
     document.body.classList.toggle('nav-locked', open);
     if (toggle) { toggle.setAttribute('aria-expanded', String(open)); toggle.innerHTML = open ? cross : bars; }
+    // keyboard: the open sheet takes the focus (its first link) and keeps it until it closes
+    if (open) requestAnimationFrame(() => sheetItems()[0]?.focus());
   };
+  const sheetItems = () => [...nav.querySelectorAll('a[href], button:not([disabled])')]
+    .filter(el => el !== toggle && !el.classList.contains('skip-link') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Tab' || !nav.classList.contains('is-open')) return;
+    const items = [...sheetItems(), toggle].filter(Boolean);
+    const i = items.indexOf(document.activeElement);
+    const next = e.shiftKey ? (i <= 0 ? items.length - 1 : i - 1) : (i === -1 || i === items.length - 1 ? 0 : i + 1);
+    e.preventDefault(); items[next].focus();
+  });
   toggle?.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
   nav.querySelectorAll('.nav__item').forEach(item => {
     if (!item.querySelector('.nav__menu')) return;
@@ -92,7 +103,7 @@ function nav() {
       item.querySelector('.nav__link').after(btn);
     }
     const label = item.querySelector('.nav__link')?.textContent.trim() || 'section';
-    btn.setAttribute('aria-label', `Show ${label} links`);
+    btn.setAttribute('aria-label', document.documentElement.lang.startsWith('de') ? `Links zu ${label} anzeigen` : `Show ${label} links`);
     btn.setAttribute('aria-expanded', 'false');
     btn.addEventListener('click', () => {
       const open = !item.classList.contains('is-expanded');
