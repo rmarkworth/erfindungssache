@@ -98,7 +98,8 @@ export function once(el, fn, { threshold = 0.35, margin = '0px', rescue = 3000 }
 }
 
 export function split(el, unit = 'words') {
-  if (!el.getAttribute('aria-label')) el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+  // the full text for screen readers as a visually hidden copy (aria-label on a <p> is not allowed and often not read)
+  const label = el.getAttribute('aria-label') || el.textContent.replace(/\s+/g, ' ').trim();
   const inners = [];
   const wrap = (text, cls) => {
     const s = document.createElement('span');
@@ -134,6 +135,13 @@ export function split(el, unit = 'words') {
   };
   walk(el);
   el.querySelectorAll('.mo-w').forEach(w => w.setAttribute('aria-hidden', 'true'));
+  if (el.matches('p, h1, h2, h3, h4, blockquote, li, span')) {
+    el.removeAttribute('aria-label');
+    const sr = document.createElement('span');
+    sr.textContent = label;
+    sr.style.cssText = 'position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0';
+    el.append(sr);
+  } else el.setAttribute('aria-label', label);
   return inners;
 }
 
