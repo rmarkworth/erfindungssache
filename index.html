@@ -36,16 +36,35 @@
   --display-tracking-xl: -0.024em;
   --ly-scale: 1.02;
 }
-/* page CSS: the logo picture in the bar and the footer, the akte stills' crop, the developing frame */
+/* page CSS: the logo picture in the bar and the footer; every video picture stands whole at 9:16, several in a row */
 .nav__logo img { height: 36px; width: 36px; border-radius: 50%; }
 .footer__mark img { height: 48px; width: 48px; border-radius: 50%; margin-right: var(--s-3); }
-#akten .tile__media > img { object-position: 50% 12%; }
-#akten .tile__media, #kanaele .tile__media { --tile-ratio: 1 / 1; }
-@media (min-width: 640px) and (max-width: 1023px) { #akten .grid > .tile, #kanaele .grid > .tile { grid-column: span 4; } #format { --h: 2; } }
-.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); }
-.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-@media (max-width: 639px) { .hero--product .hero__stage { flex: 1 1 auto; aspect-ratio: auto; min-height: 200px; } }
-@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+.hero.hero--product .hero__stage.reihe:has(> img) { contain: size; flex: 1 1 0; display: flex; justify-content: center; gap: var(--s-5); margin-inline: 0; margin-bottom: 0; background: none; border-radius: 0; overflow: visible; }
+.hero__stage.reihe > img { position: relative; inset: auto; height: 100%; width: auto; aspect-ratio: 9 / 16; object-fit: contain; border-radius: var(--r-lg); box-shadow: 0 18px 40px -24px rgb(42 47 69 / .5); }
+#akten .tile__media { --tile-ratio: 9 / 16; }
+#akten .grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+#akten .grid > .tile { grid-column: auto; }
+#akten .tile__head { flex-direction: column; align-items: flex-start; gap: 2px; }
+.paar { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2); aspect-ratio: 9 / 8; background: none; }
+.paar > img { width: 100%; height: 100%; object-fit: contain; border-radius: var(--r-md); }
+#kanaele .tile__media.paar { aspect-ratio: 9 / 8; border-radius: 0; overflow: visible; }
+.develop { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); align-self: start; }
+.develop > img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: var(--r-lg); }
+.menu-card .panel { --ratio: 100%; }
+.menu-card .panel > .frame__img { object-fit: contain; }
+@media (min-width: 640px) and (max-width: 1023px) { #akten .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } #kanaele .grid > .tile { grid-column: span 4; } #format { --h: 2; } }
+@media (max-width: 1023px) {
+  .hero.hero--product .hero__stage.reihe:has(> img) { contain: none; flex: none; aspect-ratio: auto; min-height: 0; }
+  .hero__stage.reihe > img { height: auto; width: calc((100% - 2 * var(--s-5)) / 3); }
+}
+@media (max-width: 1023px) { .develop { width: min(100%, 520px); margin: var(--s-7) auto 0; } }
+@media (max-width: 639px) {
+  .hero.hero--product .hero__stage.reihe:has(> img) { gap: var(--s-3); }
+  .hero__stage.reihe > img { width: calc((100% - var(--s-3)) / 2); }
+  .hero__stage.reihe > img:nth-child(n+3) { display: none; }
+  #akten .grid { grid-template-columns: 1fr 1fr; }
+  #akten .grid > .tile:nth-child(n+5) { display: none; }
+}
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -92,8 +111,10 @@
         </div>
         <div class="btn-row"><a class="btn btn--primary" href="https://www.youtube.com/@Erfindungssachen?sub_confirmation=1" rel="noopener">YouTube-Kanal abonnieren<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#akten">Neueste Akten ansehen</a></div>
       </div>
-      <div class="hero__stage">
-        <img src="img/hero-buehne.jpg" alt="Drei Bilder aus den Videos: das Kanalnetz unter einer Stadt, die Datenspirale einer CD und der Keil eines Reißverschlusses" width="2400" height="800" style="--ly-pos: 50% 40%" fetchpriority="high" data-source="client" data-subject="Standbilder aus Akte 01, 03 und 06">
+      <div class="hero__stage reihe">
+        <img src="img/akte-01.jpg" alt="Titelbild von Akte 01, Die Kanalisation" width="540" height="960" fetchpriority="high" data-source="client" data-subject="Akte 01">
+        <img src="img/akte-02.jpg" alt="Titelbild von Akte 02, Die Konservendose" width="540" height="960" fetchpriority="high" data-source="client" data-subject="Akte 02">
+        <img src="img/akte-03.jpg" alt="Titelbild von Akte 03, Die CD" width="540" height="960" data-source="client" data-subject="Akte 03">
       </div>
     </div></div>
   </section>
@@ -125,7 +146,7 @@
           <li><span class="rows__name">Heute und die Wendung</span><p>Eine Zahl zum Staunen, ein überraschendes Ende und die Frage für die nächste Akte.</p></li>
         </ol>
       </div>
-      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/frames/brille-auge-640.jpg" srcset="img/frames/brille-auge-640.jpg 640w, img/frames/brille-auge.jpg 1080w" sizes="(min-width: 1024px) 41vw, 100vw" alt="Querschnitt durch ein Auge mit Linse, Netzhaut und Brennpunkt, daneben eine Sammellinse vor einem Buch" width="1080" height="1350" loading="lazy" data-source="client" data-subject="Standbild aus Akte 04, Die Brille"></figure>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/frames/brille-italien.jpg" alt="Landkarte von Italien mit Pisa und Venedig und dem Stempel Italien um 1290" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 04, Die Brille"><img src="img/frames/brille-auge.jpg" alt="Querschnitt durch ein Auge mit Linse, Netzhaut und Brennpunkt, daneben eine Sammellinse vor einem Buch" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 04, Die Brille"></figure>
     </div>
   </section>
 
@@ -143,17 +164,17 @@
       </div>
       <div class="grid">
         <a class="tile span-4" href="https://www.youtube.com/@Erfindungssachen" rel="noopener">
-          <div class="tile__media tile--portrait"><img src="img/frames/buchdruck-presse-640.jpg" srcset="img/frames/buchdruck-presse-640.jpg 640w, img/frames/buchdruck-presse.jpg 1080w" sizes="(min-width: 1024px) 41vw, 100vw" alt="Eine Druckpresse auf einem Holztisch mit Kupferblock und Stahlstempel" width="1080" height="1350" loading="lazy" data-source="client" data-subject="Standbild aus Akte 07, Der Buchdruck"></div>
+          <div class="tile__media paar"><img src="img/frames/buchdruck-presse.jpg" alt="Eine Druckpresse auf einem Holztisch mit Kupferblock und Stahlstempel" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 07, Der Buchdruck"><img src="img/frames/buchdruck-kasten.jpg" alt="Eine Druckerwerkstatt mit einer fertig gedruckten Seite" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 07, Der Buchdruck"></div>
           <div class="tile__head"><h3>Shorts auf YouTube</h3><img class="ic ic-24 ic-land" src="assets/icons/youtube.svg" alt="YouTube" width="24" height="17"></div>
           <p>Alle Akten gesammelt, mit Quellen in der Beschreibung.</p>
         </a>
         <a class="tile span-4" href="https://www.instagram.com/erfindungssachen/" rel="noopener">
-          <div class="tile__media tile--portrait"><img src="img/frames/adventskalender-druck-640.jpg" srcset="img/frames/adventskalender-druck-640.jpg 640w, img/frames/adventskalender-druck.jpg 1080w" sizes="(min-width: 1024px) 41vw, 100vw" alt="Ein Adventskalender in Form eines Hauses mit 24 nummerierten Türchen" width="1080" height="1350" loading="lazy" data-source="client" data-subject="Standbild aus Akte 05, Der Adventskalender"></div>
+          <div class="tile__media paar"><img src="img/frames/advent-uhr.jpg" alt="Eine Weihnachtsuhr mit den Zahlen 13 bis 24" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 05, Der Adventskalender"><img src="img/frames/advent-haus.jpg" alt="Ein Adventskalender in Form eines Hauses mit 24 nummerierten Türchen" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 05, Der Adventskalender"></div>
           <div class="tile__head"><h3>Reels auf Instagram</h3><img class="ic ic-24" src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24"></div>
           <p>Jede Akte als Reel, dazu Fragen an dich in der Story.</p>
         </a>
         <a class="tile span-4" href="https://www.tiktok.com/@erfindungssachen" rel="noopener">
-          <div class="tile__media tile--portrait"><img src="img/frames/konservendose-wachs-640.jpg" srcset="img/frames/konservendose-wachs-640.jpg 640w, img/frames/konservendose-wachs.jpg 1080w" sizes="(min-width: 1024px) 41vw, 100vw" alt="Eine mit Korken und Wachs verschlossene Flasche auf einem Holzbrett neben einem Kessel" width="1080" height="1350" loading="lazy" data-source="client" data-subject="Standbild aus Akte 02, Die Konservendose"></div>
+          <div class="tile__media paar"><img src="img/frames/dose-wachs.jpg" alt="Eine mit Korken und Wachs verschlossene Flasche neben einem Kessel über dem Feuer" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 02, Die Konservendose"><img src="img/frames/dose-haltbar.jpg" alt="Eine verschlossene Dose mit Gemüse, die Keime bleiben draußen" width="540" height="960" loading="lazy" data-source="client" data-subject="Standbild aus Akte 02, Die Konservendose"></div>
           <div class="tile__head"><h3>Videos auf TikTok</h3><img class="ic ic-24" src="assets/icons/tiktok.svg" alt="TikTok" width="21" height="24"></div>
           <p>Dieselben 80 Sekunden, hochkant und mit Untertiteln.</p>
         </a>
@@ -199,15 +220,15 @@
   (function () {
     const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     const nr = n => String(n).padStart(2, '0');
-    const neu = (window.AKTEN || []).slice().sort((a, b) => b.akte - a.akte).slice(0, 3);
+    const neu = (window.AKTEN || []).slice().sort((a, b) => b.akte - a.akte).slice(0, 6);
     document.getElementById('aktenGrid').innerHTML = neu.map(a => `
-      <a class="tile span-4" href="${esc(a.reel)}" rel="noopener">
-        <div class="tile__media tile--portrait"><img src="${esc(a.bild)}" alt="Titelbild von Akte ${nr(a.akte)}, ${esc(a.titel)}" width="1080" height="1920" loading="lazy" data-source="client" data-subject="Akte ${nr(a.akte)}"></div>
+      <a class="tile" href="${esc(a.reel)}" rel="noopener">
+        <div class="tile__media"><img src="${esc(a.bild)}" alt="Titelbild von Akte ${nr(a.akte)}, ${esc(a.titel)}" width="1080" height="1920" loading="lazy" data-source="client" data-subject="Akte ${nr(a.akte)}"></div>
         <div class="tile__head"><h3>${esc(a.titel)}</h3><span class="tile__price">Akte ${nr(a.akte)}</span></div>
         <p class="tile__facts">${esc(a.ort)}, ${esc(a.jahr)}</p>
       </a>`).join('');
-    document.getElementById('aktenMenu').innerHTML = neu.map(a => `
-      <a class="menu-card span-4" href="${esc(a.reel)}" rel="noopener">
+    document.getElementById('aktenMenu').innerHTML = neu.slice(0, 4).map(a => `
+      <a class="menu-card span-3" href="${esc(a.reel)}" rel="noopener">
         <div class="panel"><img class="frame__img" src="${esc(a.bild)}" alt="Titelbild von Akte ${nr(a.akte)}, ${esc(a.titel)}"></div>
         <span class="t-card">${esc(a.titel)}</span>
         <span class="t-small muted">${esc(a.ort)}, ${esc(a.jahr)}</span>
