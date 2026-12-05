@@ -66,6 +66,19 @@
   #akten .grid { grid-template-columns: 1fr 1fr; }
   #akten .grid > .tile:nth-child(n+5) { display: none; }
 }
+
+/* header: the channel links under the subscribe button */
+.nav__social { display: flex; gap: var(--s-2); list-style: none; margin: 0; padding: 0; }
+.nav__social a { display: grid; place-items: center; width: 36px; height: 30px; border-radius: var(--r-sm); transition: transform var(--dur) var(--ease), background-color var(--dur) var(--ease); }
+.nav__social a:hover { transform: translateY(-2px); background: color-mix(in oklab, var(--ink) 7%, transparent); }
+.nav__social a:active { transform: translateY(0); }
+.nav__social img { height: 20px; width: auto; }
+@media (min-width: 640px) {
+  :root { --nav: 104px; }
+  .nav__actions { flex-direction: column; gap: var(--s-1); }
+  .nav:not(.is-open) .nav__actions > .nav__social { display: flex; }
+}
+.nav.is-open .nav__actions > .nav__social { justify-content: center; justify-self: center; }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -95,6 +108,11 @@
     </nav>
     <div class="nav__actions">
       <a class="btn btn--primary" href="https://www.youtube.com/@Erfindungssachen?sub_confirmation=1" rel="noopener">YouTube-Kanal abonnieren</a>
+      <ul class="nav__social" aria-label="Erfindungssachen auf">
+        <li><a href="https://www.youtube.com/@Erfindungssachen" rel="noopener" aria-label="YouTube" title="YouTube"><img src="assets/icons/youtube.svg" alt="" width="28" height="20"></a></li>
+        <li><a href="https://www.instagram.com/erfindungssachen/" rel="noopener" aria-label="Instagram" title="Instagram"><img src="assets/icons/instagram.svg" alt="" width="20" height="20"></a></li>
+        <li><a href="https://www.tiktok.com/@erfindungssachen" rel="noopener" aria-label="TikTok" title="TikTok"><img src="assets/icons/tiktok.svg" alt="" width="18" height="20"></a></li>
+      </ul>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
