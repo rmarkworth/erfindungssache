@@ -12,6 +12,17 @@ window.AKTEN = [
   "datum": "2026-12-08"
  },
  {
+  "akte": 9,
+  "titel": "Das Dynamit",
+  "jahr": "1867",
+  "ort": "Krümmel bei Geesthacht",
+  "stil": "collage",
+  "teaser": "Nitroglyzerin war stark, aber explodierte schon bei einem Stoß. Alfred Nobel machte es mit Kieselgur sicher. Mit dem Geld aus dem Dynamit stiftete er die Nobelpreise.",
+  "bild": "img/akte-09.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-10"
+ },
+ {
   "akte": 8,
   "titel": "Die Ampel",
   "jahr": "1868",
