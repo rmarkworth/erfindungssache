@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 11,
+  "titel": "Die Uhrzeit",
+  "jahr": "1893",
+  "ort": "Berlin",
+  "stil": "collage",
+  "teaser": "Früher ging jede Uhr nach der Sonne, und Deutschland hatte fünf verschiedene Uhrzeiten. Die Eisenbahn brauchte eine Zeit für alle. Seit 1893 gilt per Gesetz eine einzige.",
+  "bild": "img/akte-11.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-13"
+ },
+ {
   "akte": 10,
   "titel": "Der Kühlschrank",
   "jahr": "1877",
