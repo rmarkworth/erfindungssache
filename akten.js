@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 12,
+  "titel": "Das Streichholz",
+  "jahr": "1827",
+  "ort": "Stockton-on-Tees",
+  "stil": "iso",
+  "teaser": "Das Platin-Feuerzeug von Döbereiner gab es schon 1823, Streichhölzer verkaufte der Apotheker John Walker erst ab 1827. Ein Patent meldete er nie an. Das Sicherheitszündholz kam später aus Schweden.",
+  "bild": "img/akte-12.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-15"
+ },
+ {
   "akte": 11,
   "titel": "Die Uhrzeit",
   "jahr": "1893",
