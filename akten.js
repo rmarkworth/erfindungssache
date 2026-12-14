@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 14,
+  "titel": "Die Lichterkette",
+  "jahr": "1882",
+  "ort": "New York",
+  "stil": "iso",
+  "teaser": "Wer hat die Lichterkette erfunden? 1882 ließ Edward H. Johnson, ein Mitarbeiter von Edison, in New York 80 Glühbirnen an einen Christbaum verdrahten. Ab 1903 gab es fertige Ketten in Reihenschaltung, heute leuchten sparsame LEDs.",
+  "bild": "img/akte-14.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-24"
+ },
+ {
   "akte": 12,
   "titel": "Das Streichholz",
   "jahr": "1827",
