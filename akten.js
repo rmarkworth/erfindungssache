@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 18,
+  "titel": "Das Feuerwerk",
+  "jahr": "1044",
+  "ort": "China",
+  "stil": "collage",
+  "teaser": "Wer hat das Feuerwerk erfunden? Kein Einzelner: Alchemisten in China stießen um das 9. oder 10. Jahrhundert auf das Schwarzpulver, als sie ein Mittel für ewiges Leben suchten; die älteste erhaltene Pulverformel stammt von 1044.",
+  "bild": "img/akte-18.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-31"
+ },
+ {
   "akte": 16,
   "titel": "Das Fahrrad",
   "jahr": "1817",
