@@ -1,6 +1,28 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 16,
+  "titel": "Das Fahrrad",
+  "jahr": "1817",
+  "ort": "Mannheim",
+  "stil": "iso",
+  "teaser": "Wer hat das Fahrrad erfunden? Karl Drais fuhr 1817 in Mannheim mit seiner Laufmaschine los, ganz ohne Pedale; die heutige Form kam erst 1885 mit dem Rover und seinem Kettenantrieb.",
+  "bild": "img/akte-16.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-20"
+ },
+ {
+  "akte": 15,
+  "titel": "Der Supermarkt",
+  "jahr": "1916",
+  "ort": "Memphis",
+  "stil": "collage",
+  "teaser": "Wer hat den Supermarkt erfunden? Clarence Saunders machte 1916 in Memphis aus der Selbstbedienung ein patentiertes System: Drehkreuz, fester Weg, Kasse am Ausgang.",
+  "bild": "img/akte-15.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-22"
+ },
+ {
   "akte": 14,
   "titel": "Die Lichterkette",
   "jahr": "1882",
@@ -10,6 +32,17 @@ window.AKTEN = [
   "bild": "img/akte-14.jpg",
   "reel": "https://www.instagram.com/erfindungssachen/",
   "datum": "2026-12-24"
+ },
+ {
+  "akte": 13,
+  "titel": "Die Impfung",
+  "jahr": "1796",
+  "ort": "Berkeley",
+  "stil": "collage",
+  "teaser": "Wer hat die Impfung erfunden? Edward Jenner testete 1796 in Berkeley Kuhpocken-Material an James Phipps; schon 1774 hatte der Bauer Benjamin Jesty so geimpft. Aus lateinisch vacca (Kuh) wurde das Wort Vakzin.",
+  "bild": "img/akte-13.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-17"
  },
  {
   "akte": 12,
