@@ -1,6 +1,17 @@
 // Wird von der Pipeline gepflegt (neue Akte oben anhängen)
 window.AKTEN = [
  {
+  "akte": 24,
+  "titel": "Die Fernbedienung",
+  "jahr": "1950",
+  "ort": "USA",
+  "stil": "iso",
+  "teaser": "Wer hat die Fernbedienung erfunden? Die erste fürs Fernsehen hing 1950 am Kabel, die erste kabellose TV-Fernbedienung baute Eugene Polley 1955 als eine Art Strahlenpistole, und 1956 folgte Robert Adler mit Ultraschall.",
+  "bild": "img/akte-24.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2027-01-07"
+ },
+ {
   "akte": 18,
   "titel": "Das Feuerwerk",
   "jahr": "1044",
