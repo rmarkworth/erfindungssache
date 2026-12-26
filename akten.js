@@ -12,6 +12,28 @@ window.AKTEN = [
   "datum": "2027-01-07"
  },
  {
+  "akte": 21,
+  "titel": "Der Klettverschluss",
+  "jahr": "1951",
+  "ort": "Schweiz",
+  "stil": "iso",
+  "teaser": "Wer hat den Klettverschluss erfunden? Der Schweizer Ingenieur George de Mestral: Der Überlieferung nach brachte er 1941 Kletten von der Jagd mit, 1951 meldete er den Klettverschluss mit Haken und Schlaufen zum Patent an, abgeschaut bei der Natur.",
+  "bild": "img/akte-21.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-29"
+ },
+ {
+  "akte": 19,
+  "titel": "Die Mikrowelle",
+  "jahr": "1945",
+  "ort": "USA",
+  "stil": "iso",
+  "teaser": "Wer hat die Mikrowelle erfunden? Percy Spencer meldete das Patent 1945 für die Firma Raytheon an, nachdem er mit Radar-Magnetrons gearbeitet hatte; der Legende nach schmolz ihm dabei ein Schokoriegel in der Tasche.",
+  "bild": "img/akte-19.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2026-12-27"
+ },
+ {
   "akte": 18,
   "titel": "Das Feuerwerk",
   "jahr": "1044",
