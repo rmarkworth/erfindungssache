@@ -12,6 +12,28 @@ window.AKTEN = [
   "datum": "2027-01-07"
  },
  {
+  "akte": 23,
+  "titel": "Der Kugelschreiber",
+  "jahr": "1938",
+  "ort": "Budapest",
+  "stil": "iso",
+  "teaser": "Wer hat den Kugelschreiber erfunden? Der ungarische Journalist László Bíró: Er merkte, dass Zeitungsfarbe schnell trocknet, setzte eine Kugel in die Spitze, und 1938 wurde sein Kugelschreiber patentiert.",
+  "bild": "img/akte-23.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2027-01-05"
+ },
+ {
+  "akte": 22,
+  "titel": "Die Zahnbürste",
+  "jahr": "um 1780",
+  "ort": "London",
+  "stil": "iso",
+  "teaser": "Wer hat die Zahnbürste erfunden? Zahnbürsten gab es in China schon vor über 1000 Jahren; der Engländer William Addis gründete um 1780 in London eine Firma für Zahnbürsten, der Legende nach nach einer Idee aus dem Gefängnis.",
+  "bild": "img/akte-22.jpg",
+  "reel": "https://www.instagram.com/erfindungssachen/",
+  "datum": "2027-01-03"
+ },
+ {
   "akte": 21,
   "titel": "Der Klettverschluss",
   "jahr": "1951",
